@@ -5,6 +5,16 @@ Launch btcsim:
 
     btcsim
 
+Known issue - if you see:
+
+    Error reading tx curve CSV: open tx-curve-linear.csv: no such file or directory
+
+please workaround by running btcsim from the project directory:
+
+    cd $GOPATH/src/github.com/conformal/btcsim
+
+    btcsim
+
 You should see some information from btcwallet connecting the the chain server, generating addresses, then the miner mining blocks:
 
     2014/09/23 17:40:41 Starting btcd on simnet...
