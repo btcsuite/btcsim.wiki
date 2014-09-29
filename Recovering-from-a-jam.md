@@ -8,4 +8,4 @@ If it takes more than a couple of minutes after `Ctrl+C` and `btcsim` is still n
 * send a kill signal to btcsim: kill \`pidof btcsim\`
 * find pids of `btcd`, `btcwallet`: `ps aux | grep "datadir=/tmp/"`
 * send a kill signal to the above pids (generally 1 chain server, 1 miner, 1 actor)
-* if required, remove the datadir, logdir from the earlier `ps` output. (generally this is in `/tmp` so it shouldn't be a problem to let them be)
+* if required, remove the datadir, logdir from the earlier `ps` output. (generally these are in `/tmp` so it shouldn't be a problem to let them be)
