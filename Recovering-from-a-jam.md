@@ -5,7 +5,7 @@ In case `btcsim` is not responding, a clean shutdown can be forced by sending a 
 
 If it takes more than a couple of minutes after `Ctrl+C` and `btcsim` is still not responding, you'll need to follow these steps:
 
-* send a kill signal to btcsim: `kill\`pidof btcsim\``
+* send a kill signal to btcsim: `kill \`pidof btcsim\``
 * find pids of `btcd`, `btcwallet`: `ps aux | grep "--datadir=/tmp/"`
 * send a kill signal to the above pids (generally 1 chain server, 1 miner, 1 actor)
 * if required, remove the datadir, logdir from the earlier `ps` output. generally this is in `/tmp` so it shouldn't be a problem
