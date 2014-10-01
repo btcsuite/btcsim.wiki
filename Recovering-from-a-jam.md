@@ -7,6 +7,6 @@ If it takes more than a couple of minutes after `Ctrl+C` and `btcsim` is still n
 
 * Find and kill the main `btcsim` process
 * Find and kill the background `btcd`, `btcwallet` launched by `btcsim`
-* If required, remove the datadir, logdir used by the above processes
+* If required, remove the `datadir`, `logdir` used by the above processes
 
-Note: btcsim uses `ioutil.TempDir` for getting a temp working directory
+Note: btcsim uses `ioutil.TempDir` for getting a temp working directory, so you can find `btcd` and `btcwallet` instances by observing the `datadir` and `logdir` arguments in the processes
