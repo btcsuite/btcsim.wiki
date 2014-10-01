@@ -28,4 +28,4 @@ After all the rows of the input CSV are processed, the simulations stops automat
     2014/10/01 15:25:48 actor-18557: Shutdown
     2014/10/01 15:25:48 chainserver: Shutdown
     2014/10/01 15:25:48 Average transactions per sec: 53.23
-    2014/10/01 15:25:48 Maximum transactions per block: 5431
+    2014/10/01 15:25:48 Maximum transactions per block: 5219
