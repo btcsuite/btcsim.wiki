@@ -26,6 +26,6 @@ After all the rows of the input CSV are processed, the simulations stops automat
     788/11951^C2014/10/01 15:25:48 Received SIGINT (Ctrl+C).  Shutting down...
     2014/10/01 15:25:48 miner: Shutdown
     2014/10/01 15:25:48 actor-18557: Shutdown
-    2014/10/01 15:25:48 chainserver: Shutdown
+    2014/10/01 15:25:48 node: Shutdown
     2014/10/01 15:25:48 Average transactions per sec: 53.23
     2014/10/01 15:25:48 Maximum transactions per block: 5219
