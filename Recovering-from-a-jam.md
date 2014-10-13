@@ -12,7 +12,7 @@ If it takes more than a couple of minutes after `Ctrl+C` and `btcsim` is still
 not responding, as a last resort, you can try these steps:
 
 (Optional) Report an issue:
----------------------------
+===========================
 
 You can report an unresposive `btcsim` to [github
 issues](https://github.com/conformal/btcsim/issues). Please include a full
