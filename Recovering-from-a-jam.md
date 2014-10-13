@@ -14,9 +14,9 @@ Note:
 
 * btcsim uses `btcutil.AppDataDir` for writing logs, pids etc:
 
-POSIX (Linux/BSD): ~/.btcsim
-Mac OS: $HOME/Library/Application Support/Btcsim
-Windows: %LOCALAPPDATA%\Btcsim
-Plan 9: $home/btcsim
+POSIX (Linux/BSD): ~/.btcsim  
+Mac OS: $HOME/Library/Application Support/Btcsim  
+Windows: %LOCALAPPDATA%\Btcsim  
+Plan 9: $home/btcsim  
 
 * btcsim uses `ioutil.TempDir` for getting a temp working directory, so you can find `btcd` and `btcwallet` instances by observing the `datadir` and `logdir` arguments in the processes
