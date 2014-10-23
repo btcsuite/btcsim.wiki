@@ -38,7 +38,9 @@ If it starts `btcd`, you're good to go, but if you see this message, you're miss
     loadConfig: The blockmaxsize option must be in between 1000 and 999000 -- parsed [31999000]
     Use btcd -h to show usage
 
-The default CSV is meant for simulating normal block sizes. For large block sizes, download this file and save it to a CSV: http://sprunge.us/ZTIi
+The default CSV is meant for simulating normal block sizes. For large block sizes, use an input CSV with large block sizes, e.g.:
+
+    16200,200000,180000
 
 Now you should be able to launch btcsim with the new maximum block size and use the new CSV for input:
 
