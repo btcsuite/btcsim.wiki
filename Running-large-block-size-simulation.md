@@ -3,27 +3,14 @@ Running large block size simulation
 
 This simulation is for testing large (>1 mb) block sizes. By default btcd nodes accept a block of maximum size `999000B`.  We need to use a fork of btcwire with updated `MaxBlockPayload` to handle larger blocks:
 
-https://github.com/tuxcanfly/btcwire/tree/maxblocksize
-
-There are two ways to do this:
+Go to `btcwire` directory:
 
     cd $GOPATH/src/github.com/conformal/btcwire/
 
-... directly edit msgblock.go line 24:
+... and edit msgblock.go `MaxBlockPayload`:
 
     -const MaxBlockPayload = 1000000 // Not actually 1MB which would be 1024 * 1024
     +const MaxBlockPayload = 32 * 1000000 // Not actually 1MB which would be 1024 * 1024
-
-
-... or if you prefer, use this branch:
-
-    cd $GOPATH/src/github.com/conformal/btcwire
-
-    git remote add tuxcanfly https://github.com/tuxcanfly/btcwire
-
-    git fetch tuxcanfly
-
-    git checkout maxblocksize
 
 You'll need to re-install dependents of btcwire again, so you can do this:
 
