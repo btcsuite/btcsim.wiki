@@ -1,6 +1,3 @@
-Running large block size simulation
-===================================
-
 This simulation is for testing large (>1 mb) block sizes. By default btcd nodes accept a block of maximum size `999000B`.  We need to use a fork of btcwire with updated `MaxBlockPayload` to handle larger blocks:
 
 Go to `btcwire` directory:
