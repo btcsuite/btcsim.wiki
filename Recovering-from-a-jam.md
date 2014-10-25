@@ -1,6 +1,3 @@
-Recovering from a jam
-----------------------
-
 In case `btcsim` is not responding, a clean shutdown can be forced by sending a
 `Ctrl+C` interrupt. This will interrupt any ongoing transactions, mining etc
 and pass the interrupt to the `btcd` and `btcwallet` background instances.
