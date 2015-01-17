@@ -2,7 +2,7 @@ This simulation is for testing large (upto 32 MB) block sizes. By default btcd n
 
 Go to `btcwire` directory:
 
-    cd $GOPATH/src/github.com/conformal/btcwire/
+    cd $GOPATH/src/github.com/btcsuite/btcwire/
 
 ... and edit msgblock.go `MaxBlockPayload`:
 
@@ -11,7 +11,7 @@ Go to `btcwire` directory:
 
 You'll need to re-install dependents of btcwire again, so you can do this:
 
-    go install -v github.com/conformal/btcd github.com/conformal/btcwallet
+    go install -v github.com/btcsuite/btcd github.com/btcsuite/btcwallet
 
 To test, check that `btcd` accepts the updated param max for `-blockmaxsize`:
 
